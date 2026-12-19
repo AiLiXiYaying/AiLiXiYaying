@@ -34,9 +34,11 @@ Hello！我是一名热衷于 <b>二次元</b> 的游戏开发者.<br>
 <!-- 技术栈徽章 -->
 <b>🛠️ Tech Stack:</b><br>
 <div>
-<img src="https://img.shields.io/badge/Unreal_Engine-black?style=flat-square&logo=unreal-engine&logoColor=white">
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white">
-<img src="https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white">
+    <img src="https://img.shields.io/badge/Unreal_Engine-black?style=flat-square&logo=unreal-engine&logoColor=white">
+    <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white">
+    <img src="https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white">
+    <img src="https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white">
+    <img src="https://img.shields.io/badge/GDScript-74267B?style=flat-square&logo=godotengine&logoColor=white">
 </div>
 
 <br>
