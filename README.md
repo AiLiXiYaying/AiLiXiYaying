@@ -64,7 +64,7 @@ Hello！我是一名热衷于 <b>二次元</b> 的游戏开发者.<br>
   -->
   
   <img src="https://raw.githubusercontent.com/AiLiXiYaying/AiLiXiYaying/main/Image/KTXY.png" width="90%" style="border-radius: 10px; margin: 5px;">
-  <img src="https://raw.githubusercontent.com/AiLiXiYaying/AiLiXiYaying/main/Image/x.png" width="90%" style="border-radius: 10px; margin: 5px;">
+
   <img src="https://raw.githubusercontent.com/AiLiXiYaying/AiLiXiYaying/main/Image/DAKAXIAOKA.png" width="90%" style="border-radius: 10px; margin: 5px;">
   <img src="https://raw.githubusercontent.com/AiLiXiYaying/AiLiXiYaying/main/Image/DAKAXIAOKA1.png" width="90%" style="border-radius: 10px; margin: 5px;">
   <img src="https://raw.githubusercontent.com/AiLiXiYaying/AiLiXiYaying/main/Image/DAKAXIAOKA2.png" width="90%" style="border-radius: 10px; margin: 5px;">
