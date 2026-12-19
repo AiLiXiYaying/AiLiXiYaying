@@ -26,8 +26,8 @@
 <!-- 简介文本 -->
 <b>✨ About Me:</b><br>
 Hello！我是一名热衷于 <b>二次元</b> 的游戏开发者.<br>
-我使用 <b>Unreal Engine</b> and <b>C++</b> <br>
-现在处于学习 GamePlay 框架 ing.<br>
+我使用 <b>Unreal Engine And Godot</b> and <b>C++</b> <br>
+现在处于学习 GamePlay 框架 .<br>
 
 <br>
 
